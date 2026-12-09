@@ -64,6 +64,8 @@ flowchart LR
 
 The project loads data from four CSV files into PostgreSQL.
 
+> **Dataset note:** `csv_files/job_postings_fact.csv` is intentionally excluded from Git because it exceeds GitHub's 100 MB file limit. Keep a local copy at that path before running the import scripts. It is not included in this repository.
+
 | Table | Purpose | Rows |
 |---|---|---:|
 | `job_postings_fact` | Central fact table containing job details and salary fields | 787,686 |
