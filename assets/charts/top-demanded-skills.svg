@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most requested data analyst skills" viewBox="0 0 1000 378" width="1000" height="378">
+<style>text{font-family:Inter,Segoe UI,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#edf3fc}.sub{font-size:13px;fill:#9aabc2}.label{font-size:14px;fill:#edf3fc}.small{font-size:12px;fill:#9aabc2}.value{font-size:13px;font-weight:700;fill:#edf3fc}</style>
+<rect width="100%" height="100%" rx="18" fill="#0b1220"/>
+<circle cx="940" cy="42" r="5" fill="#45d6bd"/>
+<text x="36" y="44" class="title">Most requested data analyst skills</text>
+<text x="36" y="69" class="sub">All Data Analyst postings  -  count of job-skill mentions  -  top 5 from SQL query</text>
+<line x1="315.0" y1="103" x2="315.0" y2="319" stroke="#25344a"/>
+<text x="315.0" y="360" text-anchor="middle" class="small">0</text>
+<line x1="448.8" y1="103" x2="448.8" y2="319" stroke="#25344a"/>
+<text x="448.8" y="360" text-anchor="middle" class="small">25,935</text>
+<line x1="582.5" y1="103" x2="582.5" y2="319" stroke="#25344a"/>
+<text x="582.5" y="360" text-anchor="middle" class="small">51,871</text>
+<line x1="716.2" y1="103" x2="716.2" y2="319" stroke="#25344a"/>
+<text x="716.2" y="360" text-anchor="middle" class="small">77,807</text>
+<line x1="850.0" y1="103" x2="850.0" y2="319" stroke="#25344a"/>
+<text x="850.0" y="360" text-anchor="middle" class="small">103,743</text>
+<text x="42" y="134" class="label">sql</text>
+<rect x="315" y="116" width="477.7" height="23" rx="6" fill="#45d6bd" opacity="0.95"/>
+<text x="864" y="133" class="value">92,628</text>
+<text x="42" y="176" class="label">excel</text>
+<rect x="315" y="158" width="345.7" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="175" class="value">67,031</text>
+<text x="42" y="218" class="label">python</text>
+<rect x="315" y="200" width="295.6" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="217" class="value">57,326</text>
+<text x="42" y="260" class="label">tableau</text>
+<rect x="315" y="242" width="240.1" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="259" class="value">46,554</text>
+<text x="42" y="302" class="label">power bi</text>
+<rect x="315" y="284" width="203.5" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="301" class="value">39,468</text>
+</svg>

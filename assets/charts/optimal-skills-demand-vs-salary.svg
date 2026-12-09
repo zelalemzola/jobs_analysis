@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="High-demand skills and average salary" viewBox="0 0 1000 570" width="1000" height="570">
+<style>text{font-family:Inter,Segoe UI,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#edf3fc}.sub{font-size:13px;fill:#9aabc2}.label{font-size:14px;fill:#edf3fc}.small{font-size:12px;fill:#9aabc2}.value{font-size:13px;font-weight:700;fill:#edf3fc}</style>
+<rect width="100%" height="100%" rx="18" fill="#0b1220"/>
+<circle cx="940" cy="42" r="5" fill="#45d6bd"/>
+<text x="36" y="44" class="title">High-demand skills and average salary</text>
+<text x="36" y="69" class="sub">Remote Data Analyst postings with reported annual salary  -  all 25 rows returned by the SQL query</text>
+<line x1="95.0" y1="125" x2="95.0" y2="484" stroke="#25344a"/>
+<text x="95.0" y="509" text-anchor="middle" class="small">0</text>
+<line x1="95" y1="484.0" x2="945" y2="484.0" stroke="#25344a"/>
+<text x="83" y="488.0" text-anchor="end" class="small">$73,634</text>
+<line x1="307.5" y1="125" x2="307.5" y2="484" stroke="#25344a"/>
+<text x="307.5" y="509" text-anchor="middle" class="small">107</text>
+<line x1="95" y1="394.2" x2="945" y2="394.2" stroke="#25344a"/>
+<text x="83" y="398.2" text-anchor="end" class="small">$86,055</text>
+<line x1="520.0" y1="125" x2="520.0" y2="484" stroke="#25344a"/>
+<text x="520.0" y="509" text-anchor="middle" class="small">214</text>
+<line x1="95" y1="304.5" x2="945" y2="304.5" stroke="#25344a"/>
+<text x="83" y="308.5" text-anchor="end" class="small">$98,477</text>
+<line x1="732.5" y1="125" x2="732.5" y2="484" stroke="#25344a"/>
+<text x="732.5" y="509" text-anchor="middle" class="small">322</text>
+<line x1="95" y1="214.8" x2="945" y2="214.8" stroke="#25344a"/>
+<text x="83" y="218.8" text-anchor="end" class="small">$110,898</text>
+<line x1="945.0" y1="125" x2="945.0" y2="484" stroke="#25344a"/>
+<text x="945.0" y="509" text-anchor="middle" class="small">429</text>
+<line x1="95" y1="125.0" x2="945" y2="125.0" stroke="#25344a"/>
+<text x="83" y="129.0" text-anchor="end" class="small">$123,320</text>
+<text x="520.0" y="546" text-anchor="middle" class="small">Skill demand  -  number of salary-reported remote postings listing the skill</text>
+<text transform="translate(24 304.5) rotate(-90)" text-anchor="middle" class="small">Average annual salary</text>
+<circle cx="882.0" cy="313.5" r="7" fill="#45d6bd" opacity="0.92"><title>sql: 398 postings; average salary $97,237</title></circle>
+<text x="873.0" y="304.5" text-anchor="end" class="small" fill="#edf3fc">sql</text>
+<circle cx="601.2" cy="385.3" r="7" fill="#45d6bd" opacity="0.92"><title>excel: 256 postings; average salary $87,288</title></circle>
+<text x="592.2" y="402.3" text-anchor="end" class="small" fill="#edf3fc">excel</text>
+<circle cx="561.7" cy="283.4" r="7" fill="#45d6bd" opacity="0.92"><title>python: 236 postings; average salary $101,397</title></circle>
+<text x="552.7" y="274.4" text-anchor="end" class="small" fill="#edf3fc">python</text>
+<circle cx="549.8" cy="298.6" r="7" fill="#45d6bd" opacity="0.92"><title>tableau: 230 postings; average salary $99,288</title></circle>
+<text x="540.8" y="315.6" text-anchor="end" class="small" fill="#edf3fc">tableau</text>
+<circle cx="387.7" cy="289.9" r="7" fill="#45d6bd" opacity="0.92"><title>r: 148 postings; average salary $100,499</title></circle>
+<text x="396.7" y="280.9" text-anchor="start" class="small" fill="#edf3fc">r</text>
+<circle cx="312.5" cy="312.1" r="7" fill="#45d6bd" opacity="0.92"><title>power bi: 110 postings; average salary $97,431</title></circle>
+<text x="321.5" y="329.1" text-anchor="start" class="small" fill="#edf3fc">power bi</text>
+<circle cx="219.6" cy="301.4" r="5" fill="#62a6ff" opacity="0.92"><title>sas: 63 postings; average salary $98,902</title></circle>
+<circle cx="219.6" cy="301.4" r="5" fill="#62a6ff" opacity="0.92"><title>sas: 63 postings; average salary $98,902</title></circle>
+<circle cx="209.7" cy="375.1" r="5" fill="#62a6ff" opacity="0.92"><title>powerpoint: 58 postings; average salary $88,701</title></circle>
+<circle cx="191.9" cy="266.1" r="5" fill="#62a6ff" opacity="0.92"><title>looker: 49 postings; average salary $103,795</title></circle>
+<circle cx="189.9" cy="419.4" r="5" fill="#62a6ff" opacity="0.92"><title>word: 48 postings; average salary $82,576</title></circle>
+<circle cx="168.2" cy="199.9" r="5" fill="#62a6ff" opacity="0.92"><title>snowflake: 37 postings; average salary $112,948</title></circle>
+<circle cx="168.2" cy="260.7" r="5" fill="#62a6ff" opacity="0.92"><title>oracle: 37 postings; average salary $104,534</title></circle>
+<circle cx="164.2" cy="309.5" r="5" fill="#62a6ff" opacity="0.92"><title>sql server: 35 postings; average salary $97,786</title></circle>
+<circle cx="162.2" cy="212.4" r="5" fill="#62a6ff" opacity="0.92"><title>azure: 34 postings; average salary $111,225</title></circle>
+<circle cx="158.3" cy="233.4" r="5" fill="#62a6ff" opacity="0.92"><title>aws: 32 postings; average salary $108,317</title></circle>
+<circle cx="158.3" cy="394.0" r="5" fill="#62a6ff" opacity="0.92"><title>sheets: 32 postings; average salary $86,088</title></circle>
+<circle cx="150.4" cy="313.7" r="5" fill="#62a6ff" opacity="0.92"><title>flow: 28 postings; average salary $97,200</title></circle>
+<circle cx="148.4" cy="182.8" r="5" fill="#62a6ff" opacity="0.92"><title>go: 27 postings; average salary $115,320</title></circle>
+<circle cx="142.5" cy="350.1" r="5" fill="#62a6ff" opacity="0.92"><title>spss: 24 postings; average salary $92,170</title></circle>
+<circle cx="142.5" cy="374.5" r="5" fill="#62a6ff" opacity="0.92"><title>vba: 24 postings; average salary $88,783</title></circle>
+<circle cx="138.5" cy="198.2" r="5" fill="#62a6ff" opacity="0.92"><title>hadoop: 22 postings; average salary $113,193</title></circle>
+<circle cx="134.5" cy="258.0" r="5" fill="#62a6ff" opacity="0.92"><title>jira: 20 postings; average salary $104,918</title></circle>
+<circle cx="134.5" cy="310.9" r="5" fill="#62a6ff" opacity="0.92"><title>javascript: 20 postings; average salary $97,587</title></circle>
+<circle cx="130.6" cy="426.2" r="5" fill="#62a6ff" opacity="0.92"><title>sharepoint: 18 postings; average salary $81,634</title></circle>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Highest-paying Data Analyst jobs marked Anywhere" viewBox="0 0 1000 588" width="1000" height="588">
+<style>text{font-family:Inter,Segoe UI,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#edf3fc}.sub{font-size:13px;fill:#9aabc2}.label{font-size:14px;fill:#edf3fc}.small{font-size:12px;fill:#9aabc2}.value{font-size:13px;font-weight:700;fill:#edf3fc}</style>
+<rect width="100%" height="100%" rx="18" fill="#0b1220"/>
+<circle cx="940" cy="42" r="5" fill="#45d6bd"/>
+<text x="36" y="44" class="title">Highest-paying Data Analyst jobs marked Anywhere</text>
+<text x="36" y="69" class="sub">Location = Anywhere  -  annual salary reported  -  top 10 postings from SQL query</text>
+<line x1="315.0" y1="103" x2="315.0" y2="529" stroke="#25344a"/>
+<text x="315.0" y="570" text-anchor="middle" class="small">$0</text>
+<line x1="448.8" y1="103" x2="448.8" y2="529" stroke="#25344a"/>
+<text x="448.8" y="570" text-anchor="middle" class="small">$175,500</text>
+<line x1="582.5" y1="103" x2="582.5" y2="529" stroke="#25344a"/>
+<text x="582.5" y="570" text-anchor="middle" class="small">$351,000</text>
+<line x1="716.2" y1="103" x2="716.2" y2="529" stroke="#25344a"/>
+<text x="716.2" y="570" text-anchor="middle" class="small">$526,500</text>
+<line x1="850.0" y1="103" x2="850.0" y2="529" stroke="#25344a"/>
+<text x="850.0" y="570" text-anchor="middle" class="small">$702,000</text>
+<text x="42" y="134" class="label">Data Analyst  -  Mantys</text>
+<rect x="315" y="116" width="495.4" height="23" rx="6" fill="#45d6bd" opacity="0.95"/>
+<text x="864" y="133" class="value">$650,000</text>
+<text x="42" y="176" class="label">Director of Analytics  -  Meta</text>
+<rect x="315" y="158" width="256.4" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="175" class="value">$336,500</text>
+<text x="42" y="218" class="label">Associate Director- Data Insights ...</text>
+<rect x="315" y="200" width="195.0" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="217" class="value">$255,829</text>
+<text x="42" y="260" class="label">Data Analyst, Marketing  -  Pinteres...</text>
+<rect x="315" y="242" width="177.1" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="259" class="value">$232,423</text>
+<text x="42" y="302" class="label">Data Analyst (Hybrid/Remote)  -  Ucl...</text>
+<rect x="315" y="284" width="165.4" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="301" class="value">$217,000</text>
+<text x="42" y="344" class="label">Principal Data Analyst (Remote)  -  ...</text>
+<rect x="315" y="326" width="156.2" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="343" class="value">$205,000</text>
+<text x="42" y="386" class="label">Director, Data Analyst - HYBRID  -  ...</text>
+<rect x="315" y="368" width="144.3" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="385" class="value">$189,309</text>
+<text x="42" y="428" class="label">Principal Data Analyst, AV Perform...</text>
+<rect x="315" y="410" width="144.0" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="427" class="value">$189,000</text>
+<text x="42" y="470" class="label">Principal Data Analyst  -  SmartAsset</text>
+<rect x="315" y="452" width="141.8" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="469" class="value">$186,000</text>
+<text x="42" y="512" class="label">ERM Data Analyst  -  Get It Recruit ...</text>
+<rect x="315" y="494" width="140.2" height="23" rx="6" fill="#62a6ff" opacity="0.78"/>
+<text x="864" y="511" class="value">$184,000</text>
+</svg>
