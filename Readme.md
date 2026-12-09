@@ -166,6 +166,44 @@ erDiagram
 
 ---
 
+## Query Results & Visualizations
+
+These charts are built from the project CSVs using the same filters and aggregations as the linked SQL queries. They are static snapshots of the dataset, not live dashboard results. Salary figures are reported annual averages and should be interpreted alongside the sample counts shown.
+
+### 1. Skills employers request most
+
+![Horizontal bar chart ranking the five most requested data analyst skills](./assets/charts/top-demanded-skills.svg)
+
+**Insight:** SQL leads with **92,628 job-skill mentions**, followed by Excel (**67,031**) and Python (**57,326**). The query counts postings linked to each skill across all Data Analyst roles.
+
+### 2. Highest-paying jobs
+
+![Horizontal bar chart of the ten highest-paying Data Analyst postings marked Anywhere](./assets/charts/top-paying-jobs.svg)
+
+**Insight:** The highest listed annual salary in the top ten is **$650,000** for a Data Analyst role at Mantys. Treat this as a reported listing, not a typical salary; the chart ranks only postings with a populated annual salary and `job_location = 'Anywhere'`.
+
+### 3. Skills in the highest-paying jobs
+
+![Horizontal bar chart of skills present in the ten highest-paying Anywhere postings](./assets/charts/skills-in-top-paying-jobs.svg)
+
+**Insight:** SQL appears in **8 of the 10** highest-paying postings, Python in **7**, and Tableau in **6**. This counts how many of those selected postings list each skill.
+
+### 4. Skills with the highest average salary
+
+![Horizontal bar chart ranking the ten highest-average-salary skills, with sample counts](./assets/charts/highest-paying-skills.svg)
+
+**Insight:** PySpark ranks first at **$208,172**, but that average is based on only **2 postings**. Use the `n` labels to assess sample size: a high-ranked skill with one or two observations is less reliable as a general salary benchmark.
+
+### 5. Balancing demand and salary
+
+![Scatter plot of skill demand versus average annual salary for the top 25 remote skills](./assets/charts/optimal-skills-demand-vs-salary.svg)
+
+**Insight:** Among remote Data Analyst postings with reported salaries, SQL is the most frequently listed skill (**398 postings; $97,237 average**). Python appears in **236 postings** and averages **$101,397**. This shows the demand-versus-pay trade-off; neither measure alone defines an “optimal” skill.
+
+> **Interpretation:** Demand counts and salary averages use different filters across queries. The optimal-skills chart uses remote Data Analyst postings with non-null annual salaries, while the top-demand chart includes all Data Analyst postings. The job-postings CSV is excluded from Git due to GitHub's file-size limit, so these visuals are a snapshot of the local source data used to produce them.
+
+---
+
 ## Query Workflow
 
 ```mermaid
@@ -208,6 +246,13 @@ jobs_analysis/
 │   ├── job_postings_fact.csv
 │   ├── skills_dim.csv
 │   └── skills_job_dim.csv
+├── assets/
+│   └── charts/
+│       ├── highest-paying-skills.svg
+│       ├── optimal-skills-demand-vs-salary.svg
+│       ├── skills-in-top-paying-jobs.svg
+│       ├── top-demanded-skills.svg
+│       └── top-paying-jobs.svg
 ├── project_sql/
 │   ├── top_demanded_skills.sql
 │   ├── top_optimal_skills.sql
